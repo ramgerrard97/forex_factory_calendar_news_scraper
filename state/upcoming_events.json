@@ -1,91 +1,21 @@
 {
-  "generated_at": "2026-12-25T14:20:02.612141+00:00",
-  "week_start": "2026-12-21",
-  "week_end": "2026-12-25",
+  "generated_at": "2026-12-27T05:53:56.149188+00:00",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-01",
   "events": [
     {
-      "time": "23:00",
-      "timezone": "Asia/Kuala_Lumpur",
-      "currency": "USD",
-      "impact": "orange",
-      "event": "CB Consumer Confidence",
-      "detail": "",
-      "actual": "",
-      "forecast": "101.6",
-      "previous": "103.3",
-      "day": "Tue",
-      "date": "22/12/2026",
-      "scraped_at": "2026-12-25T14:20:02.605571+00:00"
-    },
-    {
-      "time": "21:30",
+      "time": "03:00",
       "timezone": "Asia/Kuala_Lumpur",
       "currency": "USD",
       "impact": "red",
-      "event": "Core PCE Price Index m/m",
-      "detail": "",
-      "actual": "",
-      "forecast": "0.2%",
-      "previous": "0.3%",
-      "day": "Wed",
-      "date": "23/12/2026",
-      "scraped_at": "2026-12-25T14:20:02.605571+00:00"
-    },
-    {
-      "time": "21:30",
-      "timezone": "Asia/Kuala_Lumpur",
-      "currency": "USD",
-      "impact": "orange",
-      "event": "Final GDP Price Index q/q",
-      "detail": "",
-      "actual": "",
-      "forecast": "1.9%",
-      "previous": "1.9%",
-      "day": "Wed",
-      "date": "23/12/2026",
-      "scraped_at": "2026-12-25T14:20:02.605571+00:00"
-    },
-    {
-      "time": "21:30",
-      "timezone": "Asia/Kuala_Lumpur",
-      "currency": "USD",
-      "impact": "red",
-      "event": "Final GDP q/q",
-      "detail": "",
-      "actual": "",
-      "forecast": "4.3%",
-      "previous": "4.3%",
-      "day": "Wed",
-      "date": "23/12/2026",
-      "scraped_at": "2026-12-25T14:20:02.605571+00:00"
-    },
-    {
-      "time": "11:44",
-      "timezone": "Asia/Kuala_Lumpur",
-      "currency": "JPY",
-      "impact": "red",
-      "event": "BOJ Gov Ueda Speaks",
+      "event": "FOMC Meeting Minutes",
       "detail": "",
       "actual": "",
       "forecast": "",
       "previous": "",
       "day": "Thu",
-      "date": "24/12/2026",
-      "scraped_at": "2026-12-25T14:20:02.605571+00:00"
-    },
-    {
-      "time": "07:30",
-      "timezone": "Asia/Kuala_Lumpur",
-      "currency": "JPY",
-      "impact": "orange",
-      "event": "Tokyo Core CPI y/y",
-      "detail": "",
-      "actual": "",
-      "forecast": "3.2%",
-      "previous": "2.9%",
-      "day": "Fri",
-      "date": "25/12/2026",
-      "scraped_at": "2026-12-25T14:20:02.605571+00:00"
+      "date": "31/12/2026",
+      "scraped_at": "2026-12-27T05:53:56.134037+00:00"
     }
   ]
 }
