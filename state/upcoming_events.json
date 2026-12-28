@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-28T10:16:07.566602+00:00",
+  "generated_at": "2026-12-28T20:55:58.196110+00:00",
   "week_start": "2026-12-28",
   "week_end": "2027-01-01",
   "events": [
+    {
+      "time": "22:30",
+      "timezone": "Asia/Kuala_Lumpur",
+      "currency": "USD",
+      "impact": "orange",
+      "event": "President Trump Speaks",
+      "detail": "",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "day": "Mon",
+      "date": "28/12/2026",
+      "scraped_at": "2026-12-28T20:55:58.182205+00:00"
+    },
     {
       "time": "03:00",
       "timezone": "Asia/Kuala_Lumpur",
@@ -15,7 +29,7 @@
       "previous": "",
       "day": "Thu",
       "date": "31/12/2026",
-      "scraped_at": "2026-12-28T10:16:07.531563+00:00"
+      "scraped_at": "2026-12-28T20:55:58.182205+00:00"
     }
   ]
 }
